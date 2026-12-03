@@ -20,22 +20,27 @@ a{color:#2a6496}
 </head>
 <body>
 <h1>Haden Allergy App</h1>
-<div class="subtitle">Privacy Policy &mdash; Effective August 14, 2026</div>
+<div class="subtitle">Privacy Policy &mdash; Effective December 3, 2026</div>
 
-<p><strong>Summary:</strong> The Haden Allergy App stores all your data locally on your device. We do not collect, transmit, or have access to any of your personal information. No accounts, no analytics, no tracking.</p>
+<p><strong>Summary:</strong> The Haden Allergy App keeps what you enter on your device. If Haden Allergy is on an Apple Watch paired with your iPhone, your allergies, medications and emergency details are copied to the Watch. To look up pollen, air quality, weather, place names and which country you are in, the app sends your location to the services listed in Section 3, never your allergies, medications, symptoms or contacts. We never receive your personal information through the app. No accounts, no analytics, no tracking.</p>
 
-<h2>1. Information We Collect</h2>
-<p><strong>Data stored on your device only:</strong></p>
+<h2>1. Information the App Uses</h2>
+<p><strong>Data stored on your device:</strong></p>
 <ul>
-<li><strong>Medications:</strong> Names, categories, and reminder settings you enter</li>
-<li><strong>Symptom journal entries:</strong> Dates, severity scores, and notes you record</li>
-<li><strong>App preferences:</strong> Your selected country/region and display settings</li>
-<li><strong>Your selected location:</strong> The city or coordinates you set are saved on your device so the app can load your local data the next time you open it</li>
+<li><strong>Allergies:</strong> The food, drug, venom and environmental allergies you enter</li>
+<li><strong>Emergency details:</strong> Whether you carry epinephrine and its expiry date, your blood type, medical notes, physician, and emergency contacts with their phone numbers</li>
+<li><strong>Medications:</strong> Names, doses, how often you take them, and reminder times you enter (reminders are scheduled with your device's notifications)</li>
+<li><strong>Symptom journal entries:</strong> Dates, severity, symptoms, foods and notes you record, with the place, the high pollen readings and the air quality at the time; the newest 730 entries are kept</li>
+<li><strong>Your selected location:</strong> The city, ZIP code or coordinates you set are saved on your device so the app can load your local data the next time you open it</li>
+<li><strong>Daily pollen readings:</strong> Each day's pollen readings for your area; readings older than 370 days are deleted when the app saves a new day's readings</li>
+<li><strong>App preferences:</strong> Your settings</li>
 </ul>
+<p><strong>Data copied to your Apple Watch</strong> (only if Haden Allergy is on an Apple Watch paired with your iPhone): your allergies, whether you carry epinephrine, blood type, physician, medical notes, emergency contacts, the country of your saved location, medications, the latest pollen reading with its place name, and your scan code. Your iPhone sends this copy to the Watch; it is not sent to us.</p>
 <p><strong>Location data:</strong></p>
 <ul>
-<li>When you grant permission, the app uses your device's GPS to fetch pollen counts and air quality data for your area</li>
-<li>Your coordinates are sent directly to the pollen, air quality, and geocoding providers listed in Section 3 to retrieve local data</li>
+<li>When you grant permission, the app uses your device's location (precise, if you allow it) to fetch pollen, air quality and weather for your area; the iPhone's emergency screen and Haden Allergy on your Apple Watch also use it to find which country you are in, for the emergency number</li>
+<li>Your location is sent directly to the providers listed in Section 3 to retrieve local data</li>
+<li>When you use the app, it checks (at most every 10 minutes) whether you are more than 30 km from your saved location; if so, it sends your position to OpenStreetMap Nominatim to name the place, and asks before changing your location</li>
 <li>We do not have access to your location &mdash; it goes directly from your device to these providers</li>
 </ul>
 
@@ -43,12 +48,12 @@ a{color:#2a6496}
 <p>The Haden Allergy App does not:</p>
 <ul>
 <li>Require or create user accounts</li>
-<li>Collect names, email addresses, or any personal identifiers</li>
+<li>Ask for your name or email address, or use device identifiers</li>
 <li>Use analytics, crash reporting, or tracking of any kind</li>
 <li>Use advertising identifiers or ad networks</li>
 <li>Use cookies</li>
 <li>Send any data to our servers (we don't operate data collection servers)</li>
-<li>Share, sell, or transmit your data to any third party</li>
+<li>Sell your data, or send your allergies, medications, symptoms or contacts to any third party unless you share them yourself</li>
 </ul>
 
 <h2>3. Third-Party Services</h2>
@@ -56,11 +61,11 @@ a{color:#2a6496}
 
 <h3>Google Pollen API &mdash; primary pollen source</h3>
 <ul>
-<li>Data sent: Latitude and longitude coordinates only</li>
+<li>Data sent: Latitude and longitude coordinates</li>
 <li>Their privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 </ul>
 
-<h3>Open-Meteo &mdash; pollen fallback and air quality</h3>
+<h3>Open-Meteo &mdash; pollen fallback, air quality and weather</h3>
 <ul>
 <li>Data sent: Latitude and longitude coordinates only</li>
 <li>Their privacy policy: <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></li>
@@ -73,10 +78,15 @@ a{color:#2a6496}
 <li>Ambee's privacy policy: <a href="https://www.getambee.com/privacy-policy">getambee.com/privacy-policy</a></li>
 </ul>
 
-<h3>OpenStreetMap Nominatim &mdash; geocoding (turning place names into coordinates)</h3>
+<h3>OpenStreetMap Nominatim &mdash; geocoding (turning place names into coordinates, and back)</h3>
 <ul>
-<li>Data sent: City/location search text or coordinates</li>
+<li>Data sent: The city or ZIP code you type, or your coordinates when you tap "Use My Current Location" or when the app finds you more than 30 km from your saved location</li>
 <li>Their privacy policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org/wiki/Privacy_Policy</a></li>
+</ul>
+
+<h3>Apple &mdash; your country, for the emergency number, and pharmacy maps</h3>
+<ul>
+<li>Data sent: An approximate position when the iPhone's emergency screen or Haden Allergy on your Apple Watch opens, to find which country you are in; and, only when you tap a pharmacy map link, your search and coordinates to Apple Maps</li>
 </ul>
 
 <h3>GitHub Pages (hadenallergy.github.io) &mdash; hosts this policy, the epinephrine device guides, and the shared emergency-card viewer</h3>
@@ -84,37 +94,39 @@ a{color:#2a6496}
 <li>Data sent: Standard web requests from your browser when you open these pages &mdash; the kind every website receives</li>
 <li>Like any website host, GitHub keeps standard server access logs; we never see them. Their privacy statement: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></li>
 </ul>
-<p><strong>Sharing your emergency card:</strong> when you share your card as a link, the card's contents are encoded into the part of the web address after the # symbol. Browsers never send that part to any server &mdash; not to us, not to GitHub. The card is decoded and displayed on the recipient's screen, and is never uploaded or stored anywhere.</p>
+<p><strong>Your scan code:</strong> the QR code on your cards and Action Plan, on the iPhone's emergency screen and on Haden Allergy on your Apple Watch holds your card details inside its own web address, after the # symbol. A phone that scans it opens the emergency-card viewer on this site; browsers never send the part after the # to any server, so the details are shown on that phone and are not sent to us or to GitHub. Like any web address, the link may stay in that phone's browser history.</p>
+<p><strong>Sharing a card or a file:</strong> when you use a share button (Share Card, Export My Data, Download Symptom Log and others), the file goes through the app you choose (Messages, Mail, AirDrop and others), and that app's own privacy terms apply to it.</p>
 
-<p>All services are accessed over encrypted HTTPS connections. Requests may carry the app's own API keys, which identify the app to the provider &mdash; never you. The app has no user accounts or personal identifiers, and none are sent with any request.</p>
+<p>All services are accessed over encrypted HTTPS connections. Requests may carry the app's own API keys, which identify the app to the provider &mdash; never you. The app has no user accounts and adds no identifier of you or your device to any request. Like any web service, each provider can see your device's internet (IP) address when it answers a request.</p>
 
 <h2>4. Data Storage and Security</h2>
 <ul>
-<li>All app data is stored locally on your device using iOS UserDefaults and the app's local storage</li>
-<li>Data is protected by your device's built-in encryption (iOS Data Protection)</li>
-<li>No data is stored on external servers</li>
-<li>You can delete all app data at any time using the "Clear All Data" button in the app's My Profile tab</li>
+<li>All app data is stored on your device in the app's own storage; the Apple Watch copy described in Section 1 is kept on the Watch</li>
+<li>Data is protected by your device's built-in encryption (iOS Data Protection) when a passcode is set; the app adds no encryption of its own</li>
+<li>No data is stored on our servers; we run no server for the app</li>
+<li>The "Clear All Data" button in the app's My Profile tab deletes your profile, allergies, medications, reminders, symptom log, saved location and settings from your device and empties Haden Allergy on a paired Apple Watch; it does not delete files you have shared or exported</li>
 <li>Uninstalling the app removes all stored data from your device</li>
+<li>Backups of your device (iCloud or a computer) may include a copy of the app's data</li>
 </ul>
 
 <h2>5. Children's Privacy</h2>
-<p>The Haden Allergy App does not knowingly collect any data from children under 13. Since the app collects no personal data from any user, it is compliant with COPPA (Children's Online Privacy Protection Act).</p>
+<p>The Haden Allergy App does not knowingly collect any data from children under 13.</p>
 
 <h2>6. Medical Disclaimer</h2>
 <p>The Haden Allergy App is for informational purposes only and does not provide medical advice, diagnosis, or treatment. Pollen counts are modeled regional estimates, not clinical-grade measurements. Always consult your physician or qualified healthcare provider with questions about a medical condition. Never disregard professional medical advice or delay seeking it based on information from this app.</p>
 
 <h2>7. Your Rights</h2>
-<p>Because all data is stored locally on your device and we have no access to it:</p>
+<p>Because your data is kept on your own devices and we have no access to it:</p>
 <ul>
 <li>You have full control over your data at all times</li>
-<li>You can view, modify, or delete any data within the app</li>
-<li>You can delete all data using the "Clear All Data" function</li>
-<li>Uninstalling the app permanently removes all data</li>
+<li>You can see a summary of your data, export a copy of what you entered, and delete it, within the app</li>
+<li>You can delete your data using the "Clear All Data" function</li>
+<li>Uninstalling the app removes all stored data from your device</li>
 <li>There is no account to delete because no accounts exist</li>
 </ul>
 
 <h2>8. Changes to This Policy</h2>
-<p>If we update this privacy policy, we will post the revised version at this URL and update the effective date below. Material changes are also reflected in the app's own disclaimer and data-source notices.</p>
+<p>If we update this privacy policy, we will post the revised version at this URL and update the effective date below. Material changes are also made to the app's own Privacy Policy (My Profile &rsaquo; Medical) in its next update.</p>
 
 <h2>9. Contact</h2>
 <p>If you have questions about this privacy policy or the Haden Allergy App, please contact:</p>
@@ -123,7 +135,7 @@ Website: <a href="https://www.allergyfortworth.com/">www.allergyfortworth.com</a
 Phone: 817-336-8855</p>
 
 <div class="footer">
-<p><strong>Effective Date:</strong> August 14, 2026 &nbsp;&middot;&nbsp; <strong>Last Updated:</strong> August 14, 2026</p>
+<p><strong>Effective Date:</strong> December 3, 2026 &nbsp;&middot;&nbsp; <strong>Last Updated:</strong> December 3, 2026</p>
 <p>&copy; 2026 Haden Allergy. All rights reserved.</p>
 </div>
 </body>
